@@ -29,10 +29,13 @@ DOMAIN-SUFFIX,speedtest-babybus.apple-cdn.net
 DOMAIN-SUFFIX,chengguodj.com
 DOMAIN-SUFFIX,niubi.us.kg
 
+
+
+
 # 域名关键字匹配
 DOMAIN-KEYWORD,1e100
 DOMAIN-KEYWORD,github
-
+DOMAIN-KEYWORD,proxyz
 
 # IP段匹配
 IP-CIDR,142.171.133.131/32,no-resolve
